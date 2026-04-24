@@ -1,0 +1,3 @@
+class BandModel {
+  const BandModel();
+}

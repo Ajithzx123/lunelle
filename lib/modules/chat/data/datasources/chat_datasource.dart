@@ -1,0 +1,3 @@
+class ChatDataSource {
+  const ChatDataSource();
+}

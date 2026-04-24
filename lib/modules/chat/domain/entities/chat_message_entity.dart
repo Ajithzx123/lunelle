@@ -1,0 +1,3 @@
+class ChatMessageEntity {
+  const ChatMessageEntity();
+}

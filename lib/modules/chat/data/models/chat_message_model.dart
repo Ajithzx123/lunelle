@@ -1,0 +1,3 @@
+class ChatMessageModel {
+  const ChatMessageModel();
+}

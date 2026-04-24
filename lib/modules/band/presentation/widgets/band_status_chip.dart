@@ -1,0 +1,3 @@
+class BandStatusChip {
+  const BandStatusChip();
+}

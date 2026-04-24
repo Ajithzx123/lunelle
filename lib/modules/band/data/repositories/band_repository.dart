@@ -1,0 +1,3 @@
+class BandRepository {
+  const BandRepository();
+}

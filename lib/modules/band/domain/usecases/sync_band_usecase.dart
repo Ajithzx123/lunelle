@@ -1,0 +1,3 @@
+class SyncBandUseCase {
+  const SyncBandUseCase();
+}

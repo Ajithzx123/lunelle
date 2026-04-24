@@ -1,0 +1,3 @@
+class ChatBubble {
+  const ChatBubble();
+}

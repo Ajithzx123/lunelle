@@ -1,0 +1,3 @@
+class BandEntity {
+  const BandEntity();
+}

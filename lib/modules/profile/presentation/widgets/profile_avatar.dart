@@ -1,0 +1,3 @@
+class ProfileAvatar {
+  const ProfileAvatar();
+}
